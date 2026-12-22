@@ -11,9 +11,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 
 const UNNTAK = {
-    // picomatch <= 4.0.7, ReDoS i extglob-mønstre. Ingen rettet versjon per 17. nov 2026.
-    // Bare byggeavhengighet (Vite, tinyglobby, fdir), og mønstrene kommer fra egen konfigurasjon.
-    'GHSA-fc5q-39xc-vjpf': 'picomatch ReDoS, ingen rettet versjon (lagt inn 2026-11-17)',
+    // Ingen unntak nå. Format: 'GHSA-…': 'pakke, grunn (lagt inn ÅÅÅÅ-MM-DD)',
 };
 
 const ALVORLIG = new Set(['high', 'critical']);
