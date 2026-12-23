@@ -89,7 +89,10 @@
             "php": "8.5.0"
         },
         "audit": {
-            "abandoned": "report"
+            "abandoned": "report",
+            "ignore": {
+                "GHSA-84qc-g7hh-cwgg": "openspout ODS/XLSX-leser (DoS). Leseren brukes ikke: openspout kommer bare via Filament, og appen har ingen import av regneark. Ingen rettet 4.x per 23.12.2026 (rettet i 5.16.1, Filament krever ^4.23). Fjernes når Filament tillater en rettet versjon."
+            }
         }
     },
     "minimum-stability": "stable",
